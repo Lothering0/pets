@@ -1,0 +1,7 @@
+export * from './sync'
+export * from './functor'
+export * from './from-identity'
+export * from './applicative'
+export * from './monad'
+export * from './tappable'
+export * from './zippable'
